@@ -65,13 +65,51 @@ export const projects: Project[] = [
       en: 'Reusable AI-assisted software development environment based on Specification-Driven Development, with specialized agents, automated verification, Git workflows and human approval. It integrates with Windows PowerShell and Ollama and supports local and cloud AI models.'
     },
     notes: {
-      ca: ['En una fase inicial de desenvolupament.'],
-      es: ['En una fase inicial de desarrollo.'],
-      en: ['In an early stage of development.']
+      ca: ['En fase de pilot sobre projectes reals.'],
+      es: ['En fase piloto sobre proyectos reales.'],
+      en: ['In a pilot phase on real projects.']
     },
     status: 'in-development',
     category: 'ai-systems',
-    technologies: ['PowerShell', 'Ollama', 'Qwen2.5-Coder', 'DeepSeek-R1', 'Docker', 'Git'],
+    technologies: ['PowerShell', 'Claude Code', 'Ollama', 'Qwen3.5', 'Qwen3.6', 'Anthropic API', 'Git'],
+    features: {
+      ca: [
+        "Eina de línia d'ordres en PowerShell 5.1, orquestrada per Claude Code.",
+        "Models locals a través d'Ollama: qwen3.5:9b i qwen3.6:35b.",
+        "Proveïdors remots opcionals (Anthropic API, APIs compatibles amb OpenAI, Claude CLI), només s'usen amb opt-in explícit, amb límits de despesa i registre de cada petició.",
+        'Flux de treball basat en especificacions: especificar, revisar, esmenar, aprovar, desenvolupar, validar la proposta, aplicar i registrar.',
+        '41 suites de proves amb més de 2.100 casos de prova.'
+      ],
+      es: [
+        'Herramienta de línea de comandos en PowerShell 5.1, orquestada por Claude Code.',
+        'Modelos locales a través de Ollama: qwen3.5:9b y qwen3.6:35b.',
+        'Proveedores remotos opcionales (Anthropic API, APIs compatibles con OpenAI, Claude CLI), solo se usan con opt-in explícito, con límites de gasto y registro de cada solicitud.',
+        'Flujo de trabajo basado en especificaciones: especificar, revisar, corregir, aprobar, desarrollar, validar la propuesta, aplicar y registrar.',
+        '41 suites de pruebas con más de 2.100 casos de prueba.'
+      ],
+      en: [
+        'PowerShell 5.1 command-line tool, orchestrated by Claude Code.',
+        'Local models through Ollama: qwen3.5:9b and qwen3.6:35b.',
+        'Optional remote providers (Anthropic API, OpenAI-compatible APIs, Claude CLI), used only after explicit opt-in, with spend limits and a record of each request.',
+        'Specification-driven workflow: specify, review, revise, approve, develop, proposal check, apply, record.',
+        '41 test suites with more than 2,100 test cases.'
+      ]
+    },
+    techStack: [
+      { name: 'PowerShell', role: { ca: "Llenguatge de l'eina de línia d'ordres (PowerShell 5.1).", es: 'Lenguaje de la herramienta de línea de comandos (PowerShell 5.1).', en: 'The language of the command-line tool (PowerShell 5.1).' } },
+      { name: 'Claude Code', role: { ca: 'Orquestra el flux de treball.', es: 'Orquesta el flujo de trabajo.', en: 'Orchestrates the workflow.' } },
+      { name: 'Ollama', role: { ca: 'Executa els models locals.', es: 'Ejecuta los modelos locales.', en: 'Runs the local models.' } },
+      { name: 'Qwen3.5', role: { ca: 'Model local qwen3.5:9b.', es: 'Modelo local qwen3.5:9b.', en: 'Local model qwen3.5:9b.' } },
+      { name: 'Qwen3.6', role: { ca: 'Model local qwen3.6:35b.', es: 'Modelo local qwen3.6:35b.', en: 'Local model qwen3.6:35b.' } },
+      { name: 'Anthropic API', role: { ca: "Proveïdor remot opcional, només s'usa amb una activació explícita.", es: 'Proveedor remoto opcional, solo se usa con una activación explícita.', en: 'Optional remote provider, used only after an explicit opt-in.' } },
+      { name: 'Git', role: { ca: 'Control de versions.', es: 'Control de versiones.', en: 'Version control.' } }
+    ],
+    metrics: [
+      { value: '41', label: { ca: 'suites de proves', es: 'suites de pruebas', en: 'test suites' } },
+      { value: '2100+', label: { ca: 'casos de prova', es: 'casos de prueba', en: 'test cases' } },
+      { value: '9', label: { ca: 'fases, cadascuna tancada amb un QA independent', es: 'fases, cada una cerrada con un QA independiente', en: 'phases, each closed by an independent QA' } },
+      { value: '2', label: { ca: 'models locals', es: 'modelos locales', en: 'local models' } }
+    ],
     featured: true,
     order: 3,
     links: {
