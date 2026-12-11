@@ -200,6 +200,14 @@
     "live": "Web en línea",
     "technologies": "Tecnologías"
   },
+  "projectDetail": {
+    "features": "Funcionalidades",
+    "technologies": "Tecnologías",
+    "metrics": "Métricas",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "backToProjects": "Volver a proyectos"
+  },
   "footer": {
     "navigation": "Navegación",
     "contact": "Contacto"
