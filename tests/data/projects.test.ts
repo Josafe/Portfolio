@@ -4,6 +4,12 @@ import { PROJECT_CATEGORIES, PROJECT_STATUSES, PROJECT_CONTEXTS } from '~/types/
 
 const LOCALES = ['ca', 'es', 'en'] as const
 
+function checkNonEmptyString(val: unknown, path: string, slug: string): void {
+  if (typeof val !== 'string' || val.trim() === '') {
+    throw new Error(`${path}: empty or non-string in project "${slug}"`)
+  }
+}
+
 describe('projects data validation', () => {
   it('slug is unique and URL-safe', () => {
     const slugRegex = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
@@ -112,6 +118,78 @@ describe('projects data validation', () => {
     if (dups.length > 0) {
       const detail = dups.map(([order, slugs]) => `${order} shared by ${slugs.map((s) => `"${s}"`).join(', ')}`)
       throw new Error(`order: duplicate values ${detail.join('; ')}`)
+    }
+  })
+
+  it('features has valid arrays for all locales', () => {
+    for (const p of projects) {
+      if (!p.features) continue
+      let caLen = 0
+      for (const loc of LOCALES) {
+        const arr = p.features[loc]
+        if (!Array.isArray(arr)) {
+          throw new Error(`features.${loc}: not an array in project "${p.slug}"`)
+        }
+        if (arr.length < 3 || arr.length > 6) {
+          throw new Error(`features.${loc}: ${arr.length} items instead of 3 to 6 in project "${p.slug}"`)
+        }
+        for (let i = 0; i < arr.length; i++) {
+          checkNonEmptyString(arr[i], `features.${loc}[${i}]`, p.slug)
+        }
+        if (loc !== 'ca') {
+          if (arr.length !== caLen) {
+            throw new Error(`features.${loc}: length ${arr.length} differs from ca (${caLen}) in project "${p.slug}"`)
+          }
+        } else {
+          caLen = arr.length
+        }
+      }
+    }
+  })
+
+  it('techStack has valid entries', () => {
+    for (const p of projects) {
+      if (!p.techStack) continue
+      if (!Array.isArray(p.techStack) || p.techStack.length === 0) {
+        throw new Error(`techStack: missing or empty array in project "${p.slug}"`)
+      }
+      for (let i = 0; i < p.techStack.length; i++) {
+        const entry = p.techStack[i]
+        checkNonEmptyString(entry.name, `techStack[${i}].name`, p.slug)
+        for (const loc of LOCALES) {
+          checkNonEmptyString(entry.role[loc], `techStack[${i}].role.${loc}`, p.slug)
+        }
+      }
+    }
+  })
+
+  it('metrics has valid entries', () => {
+    for (const p of projects) {
+      if (!p.metrics) continue
+      if (!Array.isArray(p.metrics) || p.metrics.length === 0) {
+        throw new Error(`metrics: missing or empty array in project "${p.slug}"`)
+      }
+      for (let i = 0; i < p.metrics.length; i++) {
+        const entry = p.metrics[i]
+        checkNonEmptyString(entry.value, `metrics[${i}].value`, p.slug)
+        for (const loc of LOCALES) {
+          checkNonEmptyString(entry.label[loc], `metrics[${i}].label.${loc}`, p.slug)
+        }
+      }
+    }
+  })
+
+  it('diagram has valid fields', () => {
+    for (const p of projects) {
+      if (!p.diagram) continue
+      const d = p.diagram
+      checkNonEmptyString(d.src, 'diagram.src', p.slug)
+      if (!d.src.startsWith('/')) {
+        throw new Error(`diagram.src: does not start with / in project "${p.slug}"`)
+      }
+      for (const loc of LOCALES) {
+        checkNonEmptyString(d.alt[loc], `diagram.alt.${loc}`, p.slug)
+      }
     }
   })
 })

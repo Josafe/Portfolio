@@ -38,4 +38,12 @@ export interface Project {
   /** Display order. Featured projects are listed first. */
   order: number
   links: ProjectLinks
+  /** Main features, 3 to 6 items per locale. */
+  features?: Localized<string[]>
+  /** Each technology and what it does in the project. */
+  techStack?: { name: string; role: Localized }[]
+  /** Real, confirmed figures only. */
+  metrics?: { value: string; label: Localized }[]
+  /** Path of an image under public/, starting with /. */
+  diagram?: { src: string; alt: Localized }
 }
