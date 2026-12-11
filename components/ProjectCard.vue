@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { Project, ProjectStatus } from '~/types/project'
 import { useI18n } from '#imports'
+import { hasProjectDetail } from '~/composables/useProjectNavigation'
 
 const props = withDefaults(
   defineProps<{
@@ -13,6 +14,9 @@ const props = withDefaults(
 
 const { t } = useI18n()
 const localize = useLocalized()
+const localePath = useLocalePath()
+
+const projectHasDetail = computed(() => hasProjectDetail(props.project))
 
 const MAX_VISIBLE_TECHNOLOGIES = 5
 const visibleTechnologies = computed(() => props.project.technologies.slice(0, MAX_VISIBLE_TECHNOLOGIES))
@@ -34,6 +38,7 @@ const linkClasses =
       'flex h-full flex-col rounded-2xl border bg-slate-900/40 p-5 transition-colors sm:p-6',
       project.featured ? 'border-brand-400/30 hover:border-brand-400/60' : 'border-slate-800 hover:border-slate-600'
     ]"
+    :style="projectHasDetail ? { viewTransitionName: `project-${project.slug}` } : undefined"
   >
     <div class="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs">
       <span
@@ -55,7 +60,14 @@ const linkClasses =
     </div>
 
     <component :is="`h${headingLevel}`" class="mt-4 text-lg font-semibold leading-snug text-white">
-      {{ localize(project.title) }}
+      <NuxtLink
+        v-if="projectHasDetail"
+        :to="localePath(`/projects/${project.slug}`)"
+        class="transition-colors duration-200 ease-out hover:text-brand-300"
+      >
+        {{ localize(project.title) }}
+      </NuxtLink>
+      <template v-else>{{ localize(project.title) }}</template>
     </component>
     <p v-if="project.context" class="mt-1 text-sm text-slate-400">
       {{ t(`projects.context.${project.context}`) }}

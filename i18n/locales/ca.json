@@ -200,6 +200,14 @@
     "live": "Web en línia",
     "technologies": "Tecnologies"
   },
+  "projectDetail": {
+    "features": "Funcionalitats",
+    "technologies": "Tecnologies",
+    "metrics": "Mètriques",
+    "previous": "Anterior",
+    "next": "Següent",
+    "backToProjects": "Tornar als projectes"
+  },
   "footer": {
     "navigation": "Navegació",
     "contact": "Contacte"
