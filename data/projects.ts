@@ -24,6 +24,43 @@ export const projects: Project[] = [
     category: 'web',
     context: 'personal',
     technologies: ['Nuxt 3', 'Vue', 'TypeScript', 'Tailwind CSS', 'Nuxt i18n'],
+    features: {
+      ca: [
+        'Disseny responsive.',
+        'Optimització SEO.',
+        'Arquitectura reutilitzable.',
+        'Multilingüe: català, castellà i anglès.',
+        'Validació automàtica de les dades dels projectes amb proves.',
+        'Pàgina de detall per projecte amb transicions de vista.'
+      ],
+      es: [
+        'Diseño responsive.',
+        'Optimización SEO.',
+        'Arquitectura reutilizable.',
+        'Multilingüe: catalán, castellano e inglés.',
+        'Validación automática de los datos de los proyectos con pruebas.',
+        'Página de detalle por proyecto con transiciones de vista.'
+      ],
+      en: [
+        'Responsive design.',
+        'SEO optimisation.',
+        'Reusable architecture.',
+        'Multilingual: Catalan, Spanish and English.',
+        'Automated validation of the project data with tests.',
+        'A detail page for each project with view transitions.'
+      ]
+    },
+    techStack: [
+      { name: 'Nuxt 3', role: { ca: "Framework de l'aplicació: rutes, renderitzat i SEO.", es: 'Framework de la aplicación: rutas, renderizado y SEO.', en: 'Application framework: routing, rendering and SEO.' } },
+      { name: 'Vue', role: { ca: 'Components de la interfície.', es: 'Componentes de la interfaz.', en: 'User interface components.' } },
+      { name: 'TypeScript', role: { ca: 'Tipus de les dades i del codi.', es: 'Tipos de los datos y del código.', en: 'Types for the data and the code.' } },
+      { name: 'Tailwind CSS', role: { ca: 'Estils i disseny responsive.', es: 'Estilos y diseño responsive.', en: 'Styling and responsive design.' } },
+      { name: 'Nuxt i18n', role: { ca: 'Traduccions i rutes en català, castellà i anglès.', es: 'Traducciones y rutas en catalán, castellano e inglés.', en: 'Translations and routes in Catalan, Spanish and English.' } },
+      { name: 'Vitest', role: { ca: 'Proves de les dades dels projectes.', es: 'Pruebas de los datos de los proyectos.', en: 'Tests of the project data.' } }
+    ],
+    metrics: [
+      { value: '3', label: { ca: 'idiomes', es: 'idiomas', en: 'languages' } }
+    ],
     featured: true,
     order: 1,
     links: {
@@ -46,6 +83,46 @@ export const projects: Project[] = [
     status: 'live',
     category: 'web',
     technologies: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Stripe'],
+    features: {
+      ca: [
+        'Reserves de classes amb franges horàries i sincronització de les pistes amb els horaris.',
+        'Pagaments amb Stripe, amb confirmació automàtica del pagament i avís de verificació.',
+        "Factures en PDF generades automàticament, amb codi QR i desades a l'emmagatzematge.",
+        'Neteja automàtica de les reserves pendents no pagades.',
+        'Pàgines de classes, viatges, tornejos i contacte, amb formulari de contacte.',
+        "Inici de sessió i registre d'usuaris."
+      ],
+      es: [
+        'Reservas de clases con franjas horarias y sincronización de las pistas con los horarios.',
+        'Pagos con Stripe, con confirmación automática del pago y aviso de verificación.',
+        'Facturas en PDF generadas automáticamente, con código QR y guardadas en el almacenamiento.',
+        'Limpieza automática de las reservas pendientes no pagadas.',
+        'Páginas de clases, viajes, torneos y contacto, con formulario de contacto.',
+        'Inicio de sesión y registro de usuarios.'
+      ],
+      en: [
+        'Lesson bookings with time slots, and courts kept in sync with the schedules.',
+        'Stripe payments, with automatic payment confirmation and a verification notice.',
+        'Invoices generated automatically as PDFs, with a QR code, and saved to storage.',
+        'Automatic cleanup of unpaid pending bookings.',
+        'Pages for lessons, trips, tournaments and contact, with a contact form.',
+        'User sign-in and registration.'
+      ]
+    },
+    techStack: [
+      { name: 'React', role: { ca: 'Interfície de la web.', es: 'Interfaz de la web.', en: "The website's user interface." } },
+      { name: 'Vite', role: { ca: 'Entorn de desenvolupament i compilació.', es: 'Entorno de desarrollo y compilación.', en: 'Development server and build tool.' } },
+      { name: 'TypeScript', role: { ca: 'Funcions del servidor de Supabase (reserves, factures i pagaments).', es: 'Funciones del servidor de Supabase (reservas, facturas y pagos).', en: 'Supabase server functions (bookings, invoices and payments).' } },
+      { name: 'Tailwind CSS', role: { ca: 'Estils i disseny responsive.', es: 'Estilos y diseño responsive.', en: 'Styling and responsive design.' } },
+      { name: 'Supabase', role: { ca: "Base de dades, inici de sessió i registre d'usuaris, emmagatzematge de les factures i funcions del servidor.", es: 'Base de datos, inicio de sesión y registro de usuarios, almacenamiento de las facturas y funciones del servidor.', en: 'Database, user sign-in and registration, invoice storage and server functions.' } },
+      { name: 'Stripe', role: { ca: 'Pagaments en línia.', es: 'Pagos en línea.', en: 'Online payments.' } }
+    ],
+    metrics: [
+      { value: '1', label: { ca: 'any en funcionament', es: 'año en funcionamiento', en: 'year in operation' } },
+      { value: '30-50', label: { ca: 'reserves al mes (classes, viatges i camps), aproximadament', es: 'reservas al mes (clases, viajes y campus), aproximadamente', en: 'bookings per month (lessons, trips and camps), approximately' } },
+      { value: '11', label: { ca: 'funcions del servidor', es: 'funciones del servidor', en: 'server functions' } },
+      { value: '7', label: { ca: 'pàgines', es: 'páginas', en: 'pages' } }
+    ],
     featured: true,
     order: 2,
     links: {
