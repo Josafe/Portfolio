@@ -63,9 +63,12 @@ const linkClasses =
       <NuxtLink
         v-if="projectHasDetail"
         :to="localePath(`/projects/${project.slug}`)"
-        class="transition-colors duration-200 ease-out hover:text-brand-300"
+        class="group inline-flex items-center gap-1.5 transition-colors duration-200 ease-out hover:text-brand-300"
       >
         {{ localize(project.title) }}
+        <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4 shrink-0 transition-transform duration-200 ease-out motion-reduce:transition-none motion-safe:group-hover:translate-x-0.5 motion-safe:group-focus-visible:translate-x-0.5" aria-hidden="true">
+          <path fill-rule="evenodd" d="M8.22 5.22a.75.75 0 011.06 0l4.25 4.25a.75.75 0 010 1.06l-4.25 4.25a.75.75 0 01-1.06-1.06L11.94 10 8.22 6.28a.75.75 0 010-1.06z" clip-rule="evenodd" />
+        </svg>
       </NuxtLink>
       <template v-else>{{ localize(project.title) }}</template>
     </component>
@@ -96,13 +99,13 @@ const linkClasses =
         <li
           v-for="tech in visibleTechnologies"
           :key="tech"
-          class="rounded-md bg-slate-800/80 px-2 py-1 text-xs text-slate-300"
+          class="rounded-md bg-slate-800/80 px-2 py-1 text-xs text-slate-300 transition-transform duration-200 ease-out motion-reduce:transition-none motion-safe:hover:-translate-y-0.5"
         >
           {{ tech }}
         </li>
         <li
           v-if="hiddenTechnologies.length"
-          class="rounded-md bg-slate-800/80 px-2 py-1 text-xs text-slate-400"
+          class="rounded-md bg-slate-800/80 px-2 py-1 text-xs text-slate-400 transition-transform duration-200 ease-out motion-reduce:transition-none motion-safe:hover:-translate-y-0.5"
           :title="hiddenTechnologies.join(', ')"
         >
           <span aria-hidden="true">+{{ hiddenTechnologies.length }}</span>
@@ -111,9 +114,20 @@ const linkClasses =
       </ul>
 
       <div
-        v-if="project.links.repository || project.links.live"
+        v-if="projectHasDetail || project.links.repository || project.links.live"
         class="mt-5 flex flex-wrap gap-2 border-t border-slate-800 pt-4"
       >
+        <NuxtLink
+          v-if="projectHasDetail"
+          :to="localePath(`/projects/${project.slug}`)"
+          :aria-label="`${t('projectCard.viewDetails')}: ${localize(project.title)}`"
+          :class="[linkClasses, 'group']"
+        >
+          {{ t('projectCard.viewDetails') }}
+          <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4 shrink-0 transition-transform duration-200 ease-out motion-reduce:transition-none motion-safe:group-hover:translate-x-0.5 motion-safe:group-focus-visible:translate-x-0.5" aria-hidden="true">
+            <path fill-rule="evenodd" d="M8.22 5.22a.75.75 0 011.06 0l4.25 4.25a.75.75 0 010 1.06l-4.25 4.25a.75.75 0 01-1.06-1.06L11.94 10 8.22 6.28a.75.75 0 010-1.06z" clip-rule="evenodd" />
+          </svg>
+        </NuxtLink>
         <a
           v-if="project.links.repository"
           :href="project.links.repository"

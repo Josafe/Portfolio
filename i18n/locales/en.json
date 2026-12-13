@@ -198,7 +198,8 @@
     "featured": "Featured",
     "repository": "Repository",
     "live": "Live site",
-    "technologies": "Technologies"
+    "technologies": "Technologies",
+    "viewDetails": "View details"
   },
   "projectDetail": {
     "features": "Features",

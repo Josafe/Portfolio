@@ -74,8 +74,8 @@ const linkClasses =
         {{ t('projectDetail.technologies') }}
       </h2>
       <dl class="mt-6 divide-y divide-slate-800 border-y border-slate-800">
-        <div v-for="tech in project.techStack" :key="tech.name" class="grid gap-1 py-4 sm:grid-cols-[12rem_1fr] sm:gap-6">
-          <dt class="font-medium text-white">{{ tech.name }}</dt>
+        <div v-for="tech in project.techStack" :key="tech.name" class="group grid gap-1 py-4 sm:grid-cols-[12rem_1fr] sm:gap-6">
+          <dt class="font-medium text-white inline-block transition-transform duration-200 ease-out motion-reduce:transition-none motion-safe:group-hover:-translate-y-0.5">{{ tech.name }}</dt>
           <dd class="text-slate-400">{{ localize(tech.role) }}</dd>
         </div>
       </dl>

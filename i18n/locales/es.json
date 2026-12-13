@@ -198,7 +198,8 @@
     "featured": "Destacado",
     "repository": "Repositorio",
     "live": "Web en línea",
-    "technologies": "Tecnologías"
+    "technologies": "Tecnologías",
+    "viewDetails": "Ver detalles"
   },
   "projectDetail": {
     "features": "Funcionalidades",

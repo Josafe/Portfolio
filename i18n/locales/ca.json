@@ -198,7 +198,8 @@
     "featured": "Destacat",
     "repository": "Repositori",
     "live": "Web en línia",
-    "technologies": "Tecnologies"
+    "technologies": "Tecnologies",
+    "viewDetails": "Veure detalls"
   },
   "projectDetail": {
     "features": "Funcionalitats",
