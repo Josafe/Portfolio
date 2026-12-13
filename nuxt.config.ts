@@ -10,13 +10,13 @@ export default defineNuxtConfig({
   components: ['~/components'],
   app: {
     head: {
-      title: 'Josafe · Full Stack & AI Systems Engineer',
+      title: 'Josafe · Full Stack Developer · AI & Big Data',
       htmlAttrs: { lang: 'ca' },
       meta: [
         {
           name: 'description',
           content:
-            'Portfolio professional de Josafe amb projectes full stack i d\'enginyeria de sistemes AI.'
+            'Portfolio professional de Josafe amb projectes full stack, d\'IA i de Big Data.'
         }
       ]
     }

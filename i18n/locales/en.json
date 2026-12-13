@@ -25,7 +25,7 @@
     },
     "about": {
       "title": "About me · Josafe.dev",
-      "description": "Professional overview of Josafe: Full Stack Developer and AI Systems Engineer specialized in scalable solutions and artificial intelligence."
+      "description": "Professional overview of Josafe: Full Stack Developer specialised in AI & Big Data, focused on scalable solutions."
     },
     "projects": {
       "title": "Projects · Josafe.dev",
@@ -39,7 +39,7 @@
   "index": {
     "hero": {
       "badge": "Hi, I'm Josafe",
-      "heading": "Full Stack Developer & AI Systems Engineer",
+      "heading": "Full Stack Developer specialised in AI & Big Data",
       "paragraph": "I build web applications, business software and AI systems: from live web platforms to development environments with specialized agents and computer-vision experiments.",
       "projects": "View projects",
       "cv": "View resume"
@@ -83,8 +83,8 @@
   "about": {
     "hero": {
       "label": "About me",
-      "heading": "Full Stack Developer & AI Systems Engineer",
-      "text": "I'm an AI Systems Engineer and Full Stack Developer focused on building scalable, maintainable and business-oriented solutions. I have experience in Laravel/Vue ecosystems, cloud integrations and multi-agent systems."
+      "heading": "Full Stack Developer specialised in AI & Big Data",
+      "text": "I'm a Full Stack Developer specialised in AI & Big Data, focused on building scalable, maintainable and business-oriented solutions. I have experience in Laravel/Vue ecosystems, cloud integrations and multi-agent systems."
     },
     "specializations": {
       "title": "Specializations",
@@ -169,7 +169,7 @@
         "description": "Design and development of complete web applications, scalable architectures and optimized workflows for modern digital products."
       },
       "ai-systems": {
-        "title": "AI Systems Engineer",
+        "title": "AI & Big Data Developer",
         "subtitle": "LLMs, Multi-Agent Systems and AI automation",
         "description": "Creation of artificial intelligence systems oriented to product with collaborative agents, intelligent automation and advanced data flows."
       },

@@ -1,6 +1,6 @@
 # Josafe.dev Portfolio · Nuxt 3
 
-Portfolio personal modern per a un desenvolupador full stack i enginyer de sistemes AI.
+Portfolio personal modern per a un desenvolupador full stack especialitzat en IA i Big Data.
 
 Web: https://www.josafe.dev
 

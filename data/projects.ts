@@ -123,6 +123,11 @@ export const projects: Project[] = [
       { value: '11', label: { ca: 'funcions del servidor', es: 'funciones del servidor', en: 'server functions' } },
       { value: '7', label: { ca: 'pàgines', es: 'páginas', en: 'pages' } }
     ],
+    notes: {
+      ca: ["MVP finalitzat l'octubre de 2026. Ara s'està estandarditzant com a plataforma per a diferents serveis."],
+      es: ['MVP finalizado en octubre de 2026. Ahora se está estandarizando como plataforma para distintos servicios.'],
+      en: ['MVP completed in October 2026. It is now being standardised as a platform for different services.']
+    },
     featured: true,
     order: 2,
     links: {
@@ -206,9 +211,9 @@ export const projects: Project[] = [
       en: 'System with multiple AI agents for solving complex tasks and contextual coordination.'
     },
     notes: {
-      ca: ['Treball de Fi de Màster (TFM).'],
-      es: ['Trabajo de Fin de Máster (TFM).'],
-      en: ["Master's thesis project (TFM)."]
+      ca: ["Projecte final del curs d'especialització en IA i Big Data."],
+      es: ['Proyecto final del curso de especialización en IA y Big Data.'],
+      en: ['Final project of the specialisation course in AI & Big Data.']
     },
     category: 'ai-systems',
     context: 'academic',

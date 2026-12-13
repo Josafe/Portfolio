@@ -25,7 +25,7 @@
     },
     "about": {
       "title": "Sobre mí · Josafe.dev",
-      "description": "Presentación profesional de Josafe: Desarrollador Full Stack e Ingeniero de Sistemas IA especializado en soluciones escalables e inteligencia artificial."
+      "description": "Presentación profesional de Josafe: Desarrollador Full Stack especializado en IA y Big Data, orientado a soluciones escalables."
     },
     "projects": {
       "title": "Proyectos · Josafe.dev",
@@ -39,7 +39,7 @@
   "index": {
     "hero": {
       "badge": "Hola, soy Josafe",
-      "heading": "Desarrollador Full Stack e ingeniero de sistemas de IA",
+      "heading": "Desarrollador Full Stack especializado en IA y Big Data",
       "paragraph": "Desarrollo aplicaciones web, software de gestión y sistemas de IA: desde plataformas web en línea hasta entornos de desarrollo con agentes especializados y experimentos de visión por computador.",
       "projects": "Ver proyectos",
       "cv": "Ver currículum"
@@ -83,8 +83,8 @@
   "about": {
     "hero": {
       "label": "Sobre mí",
-      "heading": "Desarrollador Full Stack e ingeniero de sistemas de IA",
-      "text": "Soy ingeniero de sistemas IA y desarrollador full stack orientado a construir soluciones escalables, mantenibles y orientadas al negocio. Tengo experiencia en ecosistemas Laravel/Vue, integraciones cloud y sistemas multi-agente."
+      "heading": "Desarrollador Full Stack especializado en IA y Big Data",
+      "text": "Soy desarrollador full stack especializado en IA y Big Data, orientado a construir soluciones escalables, mantenibles y orientadas al negocio. Tengo experiencia en ecosistemas Laravel/Vue, integraciones cloud y sistemas multi-agente."
     },
     "specializations": {
       "title": "Especializaciones",
@@ -169,7 +169,7 @@
         "description": "Diseño y desarrollo de aplicaciones web completas, arquitecturas escalables y flujos de trabajo optimizados para productos digitales modernos."
       },
       "ai-systems": {
-        "title": "AI Systems Engineer",
+        "title": "AI & Big Data Developer",
         "subtitle": "LLMs, Multi-Agent Systems y automatización IA",
         "description": "Creación de sistemas de inteligencia artificial orientados a producto con agentes colaborativos, automatización inteligente y flujos de datos avanzados."
       },
