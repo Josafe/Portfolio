@@ -18,6 +18,11 @@ export default defineNuxtConfig({
           content:
             'Portfolio professional de Josafe amb projectes full stack, d\'IA i de Big Data.'
         }
+      ],
+      link: [
+        { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
+        { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }
       ]
     }
   },
